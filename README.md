@@ -1,6 +1,6 @@
 # Phishing Awareness & Human-Centric Cyber Defense
 
-### CodeAlpha Cyber Security Internship – Task 2
+### CodeAlpha Cyber Security Internship 
 
 An advanced cybersecurity awareness project focused on identifying, analyzing, preventing, and responding to modern phishing attacks.
 
@@ -104,4 +104,4 @@ This repository is developed for educational and cybersecurity awareness purpose
 
 **Project:** Phishing Awareness & Human-Centric Cyber Defense  
 **Internship:** CodeAlpha Cyber Security Internship  
-**Task:** Task 2 – Phishing Awareness Training
+**Task:** Phishing Awareness Training
